@@ -16,9 +16,8 @@ const ultime = prossimo ? altre.slice(0, 3) : altre.filter((n) => n !== ultima).
 // Riquadro in evidenza: prossimo evento se c'è, altrimenti l'ultima comunicazione.
 const iso = prossimo ? prossimo.data : ultima.date;
 const [anno, mese, giorno] = iso.split('-').map(Number);
-// Ultima newsletter, pubblicata per intero nella home (testo unico con la pagina in Notizie).
+// Ultima newsletter: mostrata come card, come gli appuntamenti.
 const newsletter = news.find((n) => n.slug === 'newsletter-2-dicembre-2026');
-const NewsletterContent = newsletter?.Content;
 const vetrina = prossimo
   ? { tag: 'Prossimo evento', titolo: prossimo.titolo, link: prossimo.link ?? null,
       testo: [prossimo.ora ? `Ore ${prossimo.ora}` : '', prossimo.luogo ?? '', prossimo.descrizione ?? ''].filter(Boolean).join(' · '), cta: 'Dettagli →' }
@@ -59,11 +58,18 @@ const vetrina = prossimo
     </div>
   </div>
 
-  {NewsletterContent && (
-    <section class="section wrap" aria-labelledby="newsletter-2">
-      <h2 id="newsletter-2">Newsletter 2 – Dicembre 2026</h2>
-      <div class="prose"><NewsletterContent /></div>
-      <p class="more"><a class="btn" href={`/notizie/${newsletter.slug}/`}>Pagina della newsletter</a></p>
+  {newsletter && (
+    <section class="section wrap" aria-labelledby="newsletter">
+      <h2 id="newsletter">Newsletter</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">{newsletter.categoria}</span>
+          <h3><a href={`/notizie/${newsletter.slug}/`}>{newsletter.title}</a></h3>
+          <p class="date">{formatDate(newsletter.date)}</p>
+          <p>{excerpt(newsletter.raw)}</p>
+          <p class="file-links"><a href={`/notizie/${newsletter.slug}/`}>Leggi</a></p>
+        </article>
+      </div>
     </section>
   )}
 
