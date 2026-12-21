@@ -10,11 +10,11 @@ segnalazioni: []
 
 A settembre 2026 è stato siglato l'accordo per il rinnovo del contratto delle farmacie pubbliche.
 
-Adesso il divario con i farmacisti dipendenti delle farmacie private è ancora più evidente, essendo ancora lontana la possibilità di un accordo. Il 9 dicembre 2026 si è riaperto il tavolo di discussione tra le due parti per il rinnovo CCNL Federfama e ci sono state alcune aperture rispetto all'ultimo incontro. La trattativa proseguirà il 15 dicembre per stringere intanto sulla parte normativa e a gennaio con due incontri per affrontare la parte economica. Il momento è delicato e complicato per la nostra professione.
+Adesso il divario con i farmacisti dipendenti delle farmacie private è ancora più evidente, essendo ancora lontana la possibilità di un accordo. Il 9 dicembre 2026 si è riaperto il tavolo di discussione tra le due parti per il rinnovo CCNL Federfarma e ci sono state alcune aperture rispetto all'ultimo incontro. La trattativa proseguirà il 15 dicembre per stringere intanto sulla parte normativa e a gennaio con due incontri per affrontare la parte economica. Il momento è delicato e complicato per la nostra professione.
 
 Come associazione siamo stati impegnati nel promuovere le varie iniziative (assemblee, presidi, scioperi) per tenere alta l'attenzione e crediamo che in questo momento sia quanto mai opportuno continuare ad impegnarsi attivamente senza scoraggiarsi perché un contratto dignitoso ci spetta!
 
-Accanto a questo impegno, dobbiamo però considerarne anche un altro altrettanto importante. L'evoluzione della professione del farmacista è un dato di fatto: c'è stato lo sviluppo della farmacia dei servizi, che ha portato ad un cambiamento delle mansioni dei farmacisti con conseguente aumento delle responsabilità. Non possiamo permettere solo a Federfama di portare avanti il dibattito ed il confronto sulla professione. È importante partecipare anche noi nelle opportune sedi: Afant, Ordine ecc.
+Accanto a questo impegno, dobbiamo però considerarne anche un altro altrettanto importante. L'evoluzione della professione del farmacista è un dato di fatto: c'è stato lo sviluppo della farmacia dei servizi, che ha portato ad un cambiamento delle mansioni dei farmacisti con conseguente aumento delle responsabilità. Non possiamo permettere solo a Federfarma di portare avanti il dibattito ed il confronto sulla professione. È importante partecipare anche noi nelle opportune sedi: Afant, Ordine ecc.
 
 Rinnoviamo l'invito a tenersi informati e a partecipare attivamente in tutte le sedi dove possiamo portare il nostro contributo.
 
