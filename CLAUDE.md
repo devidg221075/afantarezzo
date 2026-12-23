@@ -27,3 +27,9 @@ Le regole del cliente valgono per questo sito e per qualsiasi altro sito svilupp
 - HERO della home: pulsante Iscriviti, presentazione, e in evidenza il prossimo evento (da `src/data/eventi.json`) oppure l'ultima comunicazione.
 - Logo ufficiale SVG e favicon JPG forniti dal cliente il 1 novembre 2026, conservati in `public/brand/afant.svg` e `public/favicon.jpg`. Il logo originale resta integro: il layout ne inquadra solo l'area visibile. Intestazione bianca e menù blu con effetto vetro, richiesti dal cliente nella stessa data.
 - Hero fotografica in `src/data/hero.json` con le quattro foto di `public/hero/`, fornite dal cliente e già pubblicate sul sito (confermato dal cliente il 4 novembre 2026). Le foto cambiano solo sullo sfondo; struttura, titolo, pulsanti e riquadro della newsletter restano invariati come richiesto dal cliente. Nessuna foto di stock da inserire senza sua richiesta.
+
+## Sito in produzione (dal 23 dicembre 2026)
+- Il sito è in produzione: ogni modifica e ogni ZIP vanno verificati prima di consegnarli.
+- Build di produzione con `PUBLIC_FORMS_ENABLED=1` e `PUBLIC_TURNSTILE_SITEKEY=0x4AAAAAAFxvf9xc30R8n2pH` (`npm run build:produzione` non le imposta da solo).
+- Controllare sempre i moduli sulla build: iscrizione (`/iscrizione/`), contatti (`/contatti/`), privacy, documenti, ricerca. Nessuna dicitura "in preparazione" o "non ancora attivo" deve comparire con i moduli attivi.
+- Non cambiare la logica di invio (`servizio-moduli/`, `/api/invia.php`): l'iscrizione scrive la persona su file e la invia.
